@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html lang="cs-cz">
+    
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="stylesheet" href="styl.css" type="text/css" />
+        <title>ZNAKOŽROUT</title>
+        <meta name="description" content="Vzhled programu na převod znaků na čísla." />
+        <meta name="keywords" content="znak, žrout, odepisovač, převaděč, převodník" />
+        <meta name="author" content="CID" />
+        <link rel="shortcut icon" href="obrázky/ikona znakozrout.jpg" />
+    </head>
+
+    <body>
+        <header>
+            <h1>
+                ZNAKOŽROUT
+            </h1>
+        </header>
+
+        <article>
+            <span>
+                <p id="id-01">
+                    Do prázdného okna pod tímto textem zadej znaky. <br />
+                    Tyto znaky budou převedeny na číslo. <br />
+                    Výsledné číslo bude přičteno ke zbývajícímu číslu pod oknem dole. <br />
+                </p>
+            </span>
+
+            <div>
+                <form action="/pridej" method="post">
+                    <label id="id-02">
+                        <textarea rows="4" cols="50" name="text"></textarea>
+                    </label>
+            
+
+                    <div id="id-03">
+                        <button type="submit">PŘIDEJ</button>
+                    </div>
+                </form>
+            </div>
+
+            <span>
+                <div>
+                    <p id="id-04">
+                        Hodnota po přidání znaků: <br />
+                    </p>
+                </div>
+                <div>
+                    <p id="id-05">
+                         <span th:text="${vysledek}">0</span>
+                    </p>
+                </div>
+            </span>
+
+            <div>
+                <form action="/odeber" method="post">
+                    <div id="id-06">
+                        <button type="submit">ODEBER -1</button>
+                    </div>
+                </form>  
+            </div>      
+
+            <div id="id-07">
+                <p>
+                    Hodnota po odebrání -1:
+                </p>
+            </div>
+
+            <div>
+                <p id="id-08">
+                    <span th:text="${vysledek}">0</span>
+                </p>
+            </div>
+
+        </article>
+
+    </body>
+
+</html>
