@@ -29,13 +29,16 @@
             </span>
 
             <div>
-                <label id="id-02">
-                    <textarea rows="4" cols="50"></textarea>
-                </label>
-            </div>
+                <form action="/pridej" method="post">
+                    <label id="id-02">
+                        <textarea rows="4" cols="50" name="text"></textarea>
+                    </label>
+            
 
-            <div id="id-03">
-                <button>PŘIDEJ</button>
+                    <div id="id-03">
+                        <button type="submit">PŘIDEJ</button>
+                    </div>
+                </form>
             </div>
 
             <span>
@@ -46,14 +49,18 @@
                 </div>
                 <div>
                     <p id="id-05">
-                        
+                         <span th:text="${vysledek}">0</span>
                     </p>
                 </div>
             </span>
 
-            <div id="id-06">
-                <button>ODEBER -1</button>
-            </div>
+            <div>
+                <form action="/odeber" method="post">
+                    <div id="id-06">
+                        <button type="submit">ODEBER -1</button>
+                    </div>
+                </form>  
+            </div>      
 
             <div id="id-07">
                 <p>
@@ -63,7 +70,7 @@
 
             <div>
                 <p id="id-08">
-                    
+                    <span th:text="${vysledek}">0</span>
                 </p>
             </div>
 
